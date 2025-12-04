@@ -4,8 +4,8 @@ public class GitClass01 {
 
     public static void main(String[] args) {
 
-        System.out.println("hello---");
-        System.out.println("This is the project version 1");
+        System.out.println("hellloooo---");
+        System.out.println("hellloooo---");
     }
 }
 // Done with version one
